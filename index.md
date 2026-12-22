@@ -19,3 +19,14 @@ Checklists for designing, launching and maintaining iOS, Android and Flutter app
 - [Maintaining a Mobile App After Launch: A Checklist for Dallas Businesses](maintaining-a-mobile-app-after-launch-a-checklist-for-dallas-businesses.html)
 - [Mobile App UX Checks Before You Launch in Seattle](mobile-app-ux-checks-before-you-launch-in-seattle.html)
 - [Maintaining a Mobile App After Launch: A Checklist for Seattle Businesses](maintaining-a-mobile-app-after-launch-a-checklist-for-seattle-businesses.html)
+
+## More location guides (final batch: Houston, Atlanta, Miami, Rochester, Texas, Manchester, Birmingham, Leeds, Sharjah, San Francisco iOS, New York, London, Dubai)
+
+- [Designing iOS Apps That Feel Native: Notes for San Francisco Product Teams](designing-ios-apps-that-feel-native-notes-for-san-francisco-product-teams.html)
+- [Maintaining an iOS App After Launch: Checklist for San Francisco Teams](maintaining-an-ios-app-after-launch-checklist-for-san-francisco-teams.html)
+- [Mobile App UX Checks Before You Launch in New York](mobile-app-ux-checks-before-you-launch-in-new-york.html)
+- [Mobile App Handover Checklist: What New York Businesses Should Receive](mobile-app-handover-checklist-what-new-york-businesses-should-receive.html)
+- [Mobile App UX Checks Before You Launch in London](mobile-app-ux-checks-before-you-launch-in-london.html)
+- [Mobile App Handover Checklist: What London Businesses Should Receive](mobile-app-handover-checklist-what-london-businesses-should-receive.html)
+- [Mobile App UX Checks Before You Launch in Dubai](mobile-app-ux-checks-before-you-launch-in-dubai.html)
+- [Mobile App Handover Checklist: What Dubai Businesses Should Receive](mobile-app-handover-checklist-what-dubai-businesses-should-receive.html)
